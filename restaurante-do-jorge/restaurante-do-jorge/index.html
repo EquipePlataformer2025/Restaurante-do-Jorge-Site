@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#100e0b" />
+    <meta
+      name="description"
+      content="Restaurante do Jorge em Nossa Senhora da Glória, Sergipe. Confira o cardápio e fale diretamente pelo WhatsApp."
+    />
+    <title>Restaurante do Jorge | A melhor picanha da cidade</title>
+    <script>document.documentElement.classList.add('intro-active');</script>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preload" as="image" href="assets/logo.jpg" fetchpriority="high" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" /></noscript>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+      integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ"
+      crossorigin="anonymous"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous" /></noscript>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Restaurante do Jorge",
+        "image": "assets/fachada-atual.png",
+        "telephone": "+55 79 99944-0931",
+        "servesCuisine": "Churrasco, picanha e comida brasileira",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Praça José Valderedo Silva, 277 — Bairro Brasília",
+          "addressLocality": "Nossa Senhora da Glória",
+          "addressRegion": "SE",
+          "postalCode": "49680-000",
+          "addressCountry": "BR"
+        },
+        "hasMap": "https://www.google.com/maps/place/Restaurante+do+Jorge/@-10.2104833,-37.417526,17z/data=!3m1!4b1!4m6!3m5!1s0x70f78ee0f34afbb:0x3bf5bd82b8af27f3!8m2!3d-10.2104833!4d-37.4149511!16s%2Fg%2F1ptzqvz5t?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D",
+        "sameAs": ["https://www.instagram.com/restaurantedojorge/"]
+      }
+    </script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="intro-screen" aria-hidden="true" role="status" aria-live="polite" aria-label="Restaurante do Jorge">
+      <div class="intro-screen__content">
+        <div class="intro-screen__logo-wrap">
+          <span class="intro-screen__orbit" aria-hidden="true"></span>
+          <img class="intro-screen__logo" src="assets/logo.jpg" alt="Logo do Restaurante do Jorge" width="150" height="150" />
+        </div>
+        <p class="intro-screen__name">Restaurante do Jorge</p>
+        <p class="intro-screen__tagline">A melhor picanha da cidade</p>
+        <div class="intro-screen__loader" aria-hidden="true"><span></span></div>
+      </div>
+    </div>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <div class="topline">
+      <div class="container topline__inner">
+        <span><span class="topline__pin" aria-hidden="true">✳</span> Nossa Senhora da Glória · Sergipe</span>
+        <a href="https://www.instagram.com/restaurantedojorge/" target="_blank" rel="noreferrer">
+          <i class="bi bi-instagram brand-icon brand-icon--instagram" aria-hidden="true"></i> @restaurantedojorge
+        </a>
+      </div>
+    </div>
+
+    <header class="site-header" id="inicio">
+      <div class="container header__inner">
+        <a class="brand" href="#inicio" aria-label="Restaurante do Jorge — início">
+          <span class="brand__mark"><img src="assets/logo.jpg" alt="" width="60" height="60" /></span>
+          <span class="brand__text">
+            <strong>Restaurante do Jorge</strong>
+            <span>A melhor picanha da cidade</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+          <a href="#fachadas">Nossa fachada</a>
+          <a href="#cardapio">Cardápio</a>
+          <a href="#contato">Como chegar</a>
+          <a class="button button--small button--gold nav-cta" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Restaurante%20do%20Jorge%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noreferrer">
+            <i class="bi bi-whatsapp brand-icon brand-icon--whatsapp" aria-hidden="true"></i>
+            WhatsApp
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow"><span></span> Tradição e sabor em Nossa Senhora da Glória</p>
+            <h1 id="hero-title">A melhor picanha<br />da <em>nossa cidade.</em></h1>
+            <p class="hero__description">
+              Churrasco, bons acompanhamentos e aquele convite para sentar à mesa. Conheça o Restaurante do Jorge.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--gold" href="#cardapio">
+                Conheça o cardápio
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
+              </a>
+              <a class="button button--outline" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Restaurante%20do%20Jorge%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noreferrer">
+              <i class="bi bi-whatsapp button__brand-icon" aria-hidden="true"></i> Fale pelo WhatsApp
+              </a>
+            </div>
+            <div class="hero__address">
+              <span class="hero__address-icon" aria-hidden="true">⌖</span>
+              <span><strong>Estamos em Glória, SE</strong><br />Praça José Valderedo Silva, 277</span>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero__image-wrap">
+              <img
+                class="hero__image"
+                src="assets/fachada-atual.png"
+                alt="Fachada atual do Restaurante do Jorge: letreiro preto e dourado, portas de vidro e revestimento amadeirado"
+                width="692"
+                height="503"
+                fetchpriority="high"
+              />
+              <span class="hero__image-glint" aria-hidden="true"></span>
+            </div>
+            <div class="hero__stamp" aria-label="A casa do Restaurante do Jorge">
+              <span class="hero__stamp-overline">RESTAURANTE DO</span>
+              <strong>JORGE</strong>
+              <span class="hero__stamp-place">GLÓRIA · SE</span>
+            </div>
+            <div class="hero__caption">
+              <span class="hero__caption-dot"></span>
+              <span><strong>Seja bem-vindo</strong><br />à nossa casa</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__bottom-line" aria-hidden="true"><span></span></div>
+      </section>
+
+      <section class="intro-band" aria-label="Especialidades">
+        <div class="container intro-band__inner">
+          <span>Feito para reunir à mesa</span><i aria-hidden="true">✦</i>
+          <span>Churrasco e picanha</span><i aria-hidden="true">✦</i>
+          <span>O sabor de Glória, Sergipe</span>
+        </div>
+      </section>
+
+      <section class="facades section-light" id="fachadas" aria-labelledby="facades-title">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <p class="eyebrow eyebrow--dark"><span></span> A casa mudou de cara</p>
+            <h2 id="facades-title">Do registro antigo à <em>fachada atual.</em></h2>
+            <p>Confira a imagem exibida pelo Google e conheça a fachada renovada do Restaurante do Jorge em 2026.</p>
+          </div>
+
+          <div class="facade-grid">
+            <figure class="facade-card facade-card--old">
+              <div class="facade-card__image">
+                <img src="assets/fachada-google.png" alt="Fachada antiga do Restaurante do Jorge, como aparece no registro antigo do Google" width="692" height="513" loading="lazy" />
+                <span class="facade-card__tag"><span aria-hidden="true">◷</span> Registro antigo</span>
+              </div>
+              <figcaption><span class="facade-card__number">01</span><span><strong>Fachada exibida pelo Google</strong><small>Uma foto de outro momento da casa</small></span></figcaption>
+            </figure>
+            <figure class="facade-card facade-card--current">
+              <div class="facade-card__image">
+                <img src="assets/fachada-atual.png" alt="Fachada atual do Restaurante do Jorge em 2026, com identidade preta e dourada" width="692" height="503" loading="lazy" />
+                <span class="facade-card__tag facade-card__tag--gold"><span aria-hidden="true">✦</span> Atual · 2026</span>
+              </div>
+              <figcaption><span class="facade-card__number">02</span><span><strong>A fachada real hoje</strong><small>Preto e dourado, a identidade atual do Jorge</small></span></figcaption>
+            </figure>
+          </div>
+          <p class="facades__note"><span aria-hidden="true">✦</span> Duas fachadas. O mesmo endereço e a mesma vontade de receber você.</p>
+        </div>
+      </section>
+
+      <section class="menu-section" id="cardapio" aria-labelledby="menu-title">
+        <div class="menu-section__ornament menu-section__ornament--one" aria-hidden="true"></div>
+        <div class="menu-section__ornament menu-section__ornament--two" aria-hidden="true"></div>
+        <div class="container menu-grid">
+          <div class="menu-copy">
+            <p class="eyebrow"><span></span> Sabor que chama para a mesa</p>
+            <h2 id="menu-title">Escolha o seu<br /><em>próximo favorito.</em></h2>
+            <p class="menu-copy__lead">Do churrasco para compartilhar aos acompanhamentos da casa, tem sempre um bom motivo para reunir todo mundo.</p>
+            <div class="menu-categories" aria-label="Categorias do cardápio">
+              <span><b>01</b> Pratos e churrascos</span>
+              <span><b>02</b> Tiragosto</span>
+              <span><b>03</b> Bebidas e sobremesas</span>
+            </div>
+            <a class="button button--gold" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20gostaria%20de%20consultar%20o%20card%C3%A1pio%20do%20Restaurante%20do%20Jorge." target="_blank" rel="noreferrer">
+              Consulte pelo WhatsApp
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
+            </a>
+            <p class="menu-copy__note">Valores e disponibilidade podem mudar. Confirme os detalhes diretamente com a equipe.</p>
+          </div>
+
+          <div class="menu-art">
+            <div class="menu-art__frame">
+              <button class="menu-art__zoom" type="button" aria-label="Ampliar cardápio completo">
+                <img src="assets/cardapio.jpeg" alt="Cardápio atualizado do Restaurante do Jorge: pratos de churrasco, tiragosto, bebidas, acompanhamentos e sobremesas" width="1726" height="2304" loading="lazy" />
+                <span class="menu-art__zoom-hint"><i class="bi bi-zoom-in" aria-hidden="true"></i> Ampliar cardápio</span>
+              </button>
+            </div>
+            <span class="menu-art__corner menu-art__corner--tl" aria-hidden="true"></span>
+            <span class="menu-art__corner menu-art__corner--br" aria-hidden="true"></span>
+            <p class="menu-art__caption">O cardápio da casa <span>·</span> toque para ampliar</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section-light" id="contato" aria-labelledby="contact-title">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow eyebrow--dark"><span></span> Vai ser um prazer receber você</p>
+            <h2 id="contact-title">A gente se encontra <em>em Glória.</em></h2>
+            <p>Chame a equipe, acompanhe o restaurante e encontre o caminho até a nossa porta.</p>
+            <div class="contact-actions">
+              <a class="contact-link contact-link--whatsapp" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Restaurante%20do%20Jorge." target="_blank" rel="noreferrer">
+                <span class="contact-link__icon contact-link__icon--whatsapp" aria-hidden="true"><i class="bi bi-whatsapp brand-icon brand-icon--whatsapp"></i></span>
+                <span><small>WhatsApp · ligação direta</small><strong>(79) 99944-0931</strong></span>
+                <span class="contact-link__arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="contact-link" href="tel:+5579999440931">
+                <span class="contact-link__icon" aria-hidden="true"><i class="bi bi-telephone-fill" aria-hidden="true"></i></span>
+                <span><small>Ligação direta</small><strong>(79) 99944-0931</strong></span>
+                <span class="contact-link__arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="contact-link" href="https://www.instagram.com/restaurantedojorge/" target="_blank" rel="noreferrer">
+                <span class="contact-link__icon contact-link__icon--insta" aria-hidden="true"><i class="bi bi-instagram brand-icon brand-icon--instagram"></i></span>
+                <span><small>Instagram</small><strong>@restaurantedojorge</strong></span>
+                <span class="contact-link__arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+          <aside class="address-card" aria-label="Endereço do restaurante">
+            <div class="address-card__top"><span class="address-card__pin" aria-hidden="true"><i class="bi bi-geo-alt" aria-hidden="true"></i></span><span>Encontre a gente</span></div>
+            <div class="address-card__rule"></div>
+            <p class="address-card__name">Restaurante<br />do Jorge</p>
+            <address>Praça José Valderedo Silva, 277<br />Bairro Brasília<br />Nossa Senhora da Glória · SE<br />CEP 49680-000</address>
+            <a class="button button--outline address-card__button" href="https://www.google.com/maps/place/Restaurante+do+Jorge/@-10.2104833,-37.417526,17z/data=!3m1!4b1!4m6!3m5!1s0x70f78ee0f34afbb:0x3bf5bd82b8af27f3!8m2!3d-10.2104833!4d-37.4149511!16s%2Fg%2F1ptzqvz5t?entry=ttu&amp;g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noreferrer">
+              Abrir no Google Maps <span aria-hidden="true">↗</span>
+            </a>
+            <span class="address-card__watermark" aria-hidden="true">J</span>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <a class="brand brand--footer" href="#inicio">
+          <span class="brand__mark"><img src="assets/logo.jpg" alt="" width="52" height="52" loading="lazy" /></span>
+          <span class="brand__text"><strong>Restaurante do Jorge</strong><span>A melhor picanha da cidade</span></span>
+        </a>
+        <p>Feito com orgulho em Nossa Senhora da Glória, SE <span aria-hidden="true">✦</span> 2026</p>
+        <a class="footer__top" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+
+    <dialog class="menu-dialog" aria-label="Cardápio ampliado">
+      <form method="dialog"><button class="menu-dialog__close" aria-label="Fechar cardápio">×</button></form>
+      <img src="assets/cardapio.jpeg" alt="Cardápio atualizado do Restaurante do Jorge em tamanho ampliado" width="1726" height="2304" />
+    </dialog>
+  </body>
+</html>
