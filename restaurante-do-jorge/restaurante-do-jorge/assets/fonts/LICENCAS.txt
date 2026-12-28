@@ -1,0 +1,7 @@
+Fontes e ícones hospedados localmente
+
+- DM Sans (c) The DM Sans Project Authors - SIL Open Font License 1.1 - https://github.com/googlefonts/dm-fonts
+- Playfair Display (c) The Playfair Display Project Authors - SIL Open Font License 1.1 - https://github.com/clauswilke/playfair
+- Bootstrap Icons 1.13.2 (c) The Bootstrap Authors - MIT License - https://github.com/twbs/icons
+
+Arquivos obtidos dos pacotes npm @fontsource/dm-sans 5.3.1, @fontsource/playfair-display 5.3.1 e bootstrap-icons 1.13.2.

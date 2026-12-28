@@ -1,36 +1,19 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="intro-active">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' https://i.ytimg.com; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src https://www.youtube-nocookie.com https://www.youtube.com; manifest-src 'none'; base-uri 'none'; form-action 'self'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="theme-color" content="#100e0b" />
     <meta
       name="description"
-      content="Restaurante do Jorge em Nossa Senhora da Glória, Sergipe. Confira o cardápio e fale diretamente pelo WhatsApp."
+      content="Restaurante do Jorge em Nossa Senhora da Glória, Sergipe. Churrasco, picanha, self-service e cardápio completo. Fale diretamente pelo WhatsApp."
     />
     <title>Restaurante do Jorge | A melhor picanha da cidade</title>
-    <script>document.documentElement.classList.add('intro-active');</script>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <link rel="preload" as="image" href="assets/logo.jpg" fetchpriority="high" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" /></noscript>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
-      integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ"
-      crossorigin="anonymous"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous" /></noscript>
+    <link rel="stylesheet" href="fonts.css" />
     <link rel="stylesheet" href="styles.css" />
     <script type="application/ld+json">
       {
@@ -39,7 +22,7 @@
         "name": "Restaurante do Jorge",
         "image": "assets/fachada-atual.png",
         "telephone": "+55 79 99944-0931",
-        "servesCuisine": "Churrasco, picanha e comida brasileira",
+        "servesCuisine": "Churrasco, picanha, self-service e comida brasileira",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Praça José Valderedo Silva, 277 — Bairro Brasília",
@@ -71,7 +54,7 @@
     <div class="topline">
       <div class="container topline__inner">
         <span><span class="topline__pin" aria-hidden="true">✳</span> Nossa Senhora da Glória · Sergipe</span>
-        <a href="https://www.instagram.com/restaurantedojorge/" target="_blank" rel="noreferrer">
+        <a href="https://www.instagram.com/restaurantedojorge/" target="_blank" rel="noopener noreferrer">
           <i class="bi bi-instagram brand-icon brand-icon--instagram" aria-hidden="true"></i> @restaurantedojorge
         </a>
       </div>
@@ -100,8 +83,11 @@
         <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
           <a href="#fachadas">Nossa fachada</a>
           <a href="#cardapio">Cardápio</a>
+          <a href="#self-service">Self-service</a>
+          <a href="#sobremesas">Sobremesas</a>
+          <a href="#espacos">Nossos espaços</a>
           <a href="#contato">Como chegar</a>
-          <a class="button button--small button--gold nav-cta" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Restaurante%20do%20Jorge%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noreferrer">
+          <a class="button button--small button--gold nav-cta" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Restaurante%20do%20Jorge%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener noreferrer">
             <i class="bi bi-whatsapp brand-icon brand-icon--whatsapp" aria-hidden="true"></i>
             WhatsApp
           </a>
@@ -124,7 +110,7 @@
                 Conheça o cardápio
                 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
               </a>
-              <a class="button button--outline" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Restaurante%20do%20Jorge%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noreferrer">
+              <a class="button button--outline" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Restaurante%20do%20Jorge%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener noreferrer">
               <i class="bi bi-whatsapp button__brand-icon" aria-hidden="true"></i> Fale pelo WhatsApp
               </a>
             </div>
@@ -140,8 +126,8 @@
                 class="hero__image"
                 src="assets/fachada-atual.png"
                 alt="Fachada atual do Restaurante do Jorge: letreiro preto e dourado, portas de vidro e revestimento amadeirado"
-                width="692"
-                height="503"
+                width="624"
+                height="510"
                 fetchpriority="high"
               />
               <span class="hero__image-glint" aria-hidden="true"></span>
@@ -179,14 +165,14 @@
           <div class="facade-grid">
             <figure class="facade-card facade-card--old">
               <div class="facade-card__image">
-                <img src="assets/fachada-google.png" alt="Fachada antiga do Restaurante do Jorge, como aparece no registro antigo do Google" width="692" height="513" loading="lazy" />
+                <img src="assets/fachada-google.png" alt="Fachada antiga do Restaurante do Jorge, com letreiro escuro e detalhes dourados sobre o revestimento de tijolo" width="640" height="480" loading="lazy" />
                 <span class="facade-card__tag"><span aria-hidden="true">◷</span> Registro antigo</span>
               </div>
               <figcaption><span class="facade-card__number">01</span><span><strong>Fachada exibida pelo Google</strong><small>Uma foto de outro momento da casa</small></span></figcaption>
             </figure>
             <figure class="facade-card facade-card--current">
               <div class="facade-card__image">
-                <img src="assets/fachada-atual.png" alt="Fachada atual do Restaurante do Jorge em 2026, com identidade preta e dourada" width="692" height="503" loading="lazy" />
+                <img src="assets/fachada-atual.png" alt="Fachada atual do Restaurante do Jorge em 2026, com identidade preta e dourada" width="624" height="510" loading="lazy" />
                 <span class="facade-card__tag facade-card__tag--gold"><span aria-hidden="true">✦</span> Atual · 2026</span>
               </div>
               <figcaption><span class="facade-card__number">02</span><span><strong>A fachada real hoje</strong><small>Preto e dourado, a identidade atual do Jorge</small></span></figcaption>
@@ -209,7 +195,7 @@
               <span><b>02</b> Tiragosto</span>
               <span><b>03</b> Bebidas e sobremesas</span>
             </div>
-            <a class="button button--gold" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20gostaria%20de%20consultar%20o%20card%C3%A1pio%20do%20Restaurante%20do%20Jorge." target="_blank" rel="noreferrer">
+            <a class="button button--gold" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20gostaria%20de%20consultar%20o%20card%C3%A1pio%20do%20Restaurante%20do%20Jorge." target="_blank" rel="noopener noreferrer">
               Consulte pelo WhatsApp
               <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
             </a>
@@ -230,6 +216,209 @@
         </div>
       </section>
 
+      <section class="self-section section-light" id="self-service" aria-labelledby="self-title">
+        <div class="container">
+          <div class="self-grid">
+            <figure class="self-media">
+              <div class="self-media__image">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="assets/self-service-384.avif 384w, assets/self-service.avif 576w"
+                    sizes="(max-width: 700px) 88vw, 460px"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="assets/self-service-384.webp 384w, assets/self-service.webp 576w"
+                    sizes="(max-width: 700px) 88vw, 460px"
+                  />
+                  <img
+                    src="assets/self-service.jpeg"
+                    alt="Bancada de self-service do Restaurante do Jorge em madeira, com pilhas de pratos brancos à frente e cubas tampadas com opções quentes, saladas e acompanhamentos"
+                    width="576"
+                    height="1024"
+                    loading="lazy"
+                    decoding="async"
+                    fetchpriority="low"
+                  />
+                </picture>
+                <span class="facade-card__tag facade-card__tag--gold"><span aria-hidden="true">✦</span> Buffet self-service</span>
+              </div>
+              <figcaption class="self-media__caption">
+                <span class="facade-card__number">✦</span>
+                <span><strong>Bancada completa no almoço</strong><small>Pratos quentes, saladas e acompanhamentos fresquinhos</small></span>
+              </figcaption>
+            </figure>
+
+            <div class="self-copy">
+              <p class="eyebrow eyebrow--dark"><span></span> Almoço no seu ritmo</p>
+              <h2 id="self-title">Variedade na bancada,<br /><em>sabor de casa.</em></h2>
+              <p class="self-copy__lead">
+                Para quem busca praticidade sem abrir mão de comer bem, o nosso self-service reúne opções preparadas com capricho, bancada organizada e ambiente climatizado para você montar o prato do seu jeito.
+              </p>
+              <div class="self-highlights" aria-label="Destaques do self-service">
+                <span><b>01</b> Pratos quentes e acompanhamentos tradicionais</span>
+                <span><b>02</b> Saladas frescas e reposição cuidadosa na bancada</span>
+                <span><b>03</b> Salão climatizado e atendimento ágil no almoço</span>
+              </div>
+              <a class="button button--gold" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20self-service%20do%20Restaurante%20do%20Jorge." target="_blank" rel="noopener noreferrer">
+                Consulte o self-service
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
+              </a>
+              <p class="self-copy__note">Opções do dia, horários e valores podem variar. Confirme os detalhes diretamente com a nossa equipe.</p>
+            </div>
+          </div>
+
+          <div class="self-video" aria-labelledby="self-video-title">
+            <div class="self-video__copy">
+              <p class="eyebrow"><span></span> Em movimento · Shorts</p>
+              <h3 id="self-video-title">Veja de perto o nosso <em>self-service.</em></h3>
+              <p class="self-video__lead">
+                Assista ao registro rápido da nossa bancada e sinta o clima do almoço no Restaurante do Jorge.
+              </p>
+              <div class="self-video__actions">
+                <button class="button button--gold self-video__play-btn" type="button" data-play-target="self-short">
+                  Assistir ao vídeo
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 4.8 15.2 10l-8.7 5.2V4.8Z" fill="currentColor" stroke="none" /></svg>
+                </button>
+                <a class="button button--outline" href="https://www.youtube.com/shorts/86CN5OlvPQA" target="_blank" rel="noopener noreferrer">
+                  Abrir no YouTube <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="self-video__stage">
+              <div class="self-video__frame">
+                <div
+                  class="yt-lite"
+                  id="self-short"
+                  data-video-id="86CN5OlvPQA"
+                  data-video-title="Self-service do Restaurante do Jorge"
+                >
+                  <button
+                    class="yt-lite__trigger"
+                    type="button"
+                    aria-label="Reproduzir vídeo do self-service do Restaurante do Jorge"
+                  >
+                    <picture class="yt-lite__backdrop" aria-hidden="true">
+                      <source type="image/avif" srcset="assets/self-service-384.avif" />
+                      <source type="image/webp" srcset="assets/self-service-384.webp" />
+                      <img src="assets/self-service.jpeg" alt="" width="384" height="683" loading="lazy" decoding="async" />
+                    </picture>
+                    <img
+                      class="yt-lite__thumb"
+                      data-src="https://i.ytimg.com/vi/86CN5OlvPQA/hqdefault.jpg"
+                      alt=""
+                      width="480"
+                      height="360"
+                      decoding="async"
+                    />
+                    <span class="yt-lite__shade" aria-hidden="true"></span>
+                    <span class="yt-lite__badge"><span aria-hidden="true">✦</span> Shorts · Self-service</span>
+                    <span class="yt-lite__play" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5L8 5.5Z" /></svg>
+                    </span>
+                    <span class="yt-lite__hint">Toque para assistir</span>
+                  </button>
+                </div>
+              </div>
+              <span class="menu-art__corner menu-art__corner--tl" aria-hidden="true"></span>
+              <span class="menu-art__corner menu-art__corner--br self-video__corner" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dessert-section" id="sobremesas" aria-labelledby="dessert-title">
+        <div class="menu-section__ornament menu-section__ornament--two" aria-hidden="true"></div>
+        <div class="container dessert-grid">
+          <div class="dessert-art">
+            <div class="dessert-art__frame">
+              <img src="assets/sobremesas.jpeg" alt="Vitrine refrigerada do Restaurante do Jorge com potinhos de sobremesas e tortas em formas, organizados em três prateleiras" width="1000" height="1333" loading="lazy" />
+              <span class="dessert-art__glint" aria-hidden="true"></span>
+            </div>
+            <div class="dessert-art__stamp" aria-label="Todas as sobremesas a 7 reais">
+              <span>TODAS A</span>
+              <strong>R$ 7</strong>
+              <span>CADA</span>
+            </div>
+            <span class="menu-art__corner menu-art__corner--tl" aria-hidden="true"></span>
+            <span class="menu-art__corner menu-art__corner--br dessert-art__corner" aria-hidden="true"></span>
+            <p class="dessert-art__caption">Direto da nossa vitrine</p>
+          </div>
+
+          <div class="dessert-copy">
+            <p class="eyebrow"><span></span> Para fechar a refeição</p>
+            <h2 id="dessert-title">Sempre cabe<br /><em>uma sobremesa.</em></h2>
+            <p class="dessert-copy__lead">Depois do churrasco, nada melhor do que um doce gelado da vitrine. São dez opções para escolher, todas pelo mesmo valor.</p>
+            <ul class="dessert-list" aria-label="Sobremesas do cardápio">
+              <li><b>01</b><span>Pudim de leite condensado</span><i aria-hidden="true"></i><em>R$ 7,00</em></li>
+              <li><b>02</b><span>Doce de leite</span><i aria-hidden="true"></i><em>R$ 7,00</em></li>
+              <li><b>03</b><span>Mousse de maracujá</span><i aria-hidden="true"></i><em>R$ 7,00</em></li>
+              <li><b>04</b><span>Mousse de limão</span><i aria-hidden="true"></i><em>R$ 7,00</em></li>
+              <li><b>05</b><span>Delícia de abacaxi</span><i aria-hidden="true"></i><em>R$ 7,00</em></li>
+              <li><b>06</b><span>Pavê de coco</span><i aria-hidden="true"></i><em>R$ 7,00</em></li>
+              <li><b>07</b><span>Pavê de amendoim</span><i aria-hidden="true"></i><em>R$ 7,00</em></li>
+              <li><b>08</b><span>Pavê de biscoito</span><i aria-hidden="true"></i><em>R$ 7,00</em></li>
+              <li><b>09</b><span>Pavê de ameixa</span><i aria-hidden="true"></i><em>R$ 7,00</em></li>
+              <li><b>10</b><span>Marrom e amarelo</span><i aria-hidden="true"></i><em>R$ 7,00</em></li>
+            </ul>
+            <a class="button button--gold" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20quais%20sobremesas%20est%C3%A3o%20dispon%C3%ADveis%20hoje%20no%20Restaurante%20do%20Jorge." target="_blank" rel="noopener noreferrer">
+              Pergunte as de hoje
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
+            </a>
+            <p class="menu-copy__note">Valores e disponibilidade podem mudar. Confirme os sabores do dia diretamente com a equipe.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="spaces section-light" id="espacos" aria-labelledby="spaces-title">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <p class="eyebrow eyebrow--dark"><span></span> Nossos espaços</p>
+            <h2 id="spaces-title">Um lugar para cada <em>ocasião.</em></h2>
+            <p>Conheça o salão onde o almoço acontece e o espaço reservado para quem quer mesa garantida.</p>
+          </div>
+
+          <div class="space-list">
+            <article class="space space--main">
+              <figure class="space__media">
+                <div class="space__image">
+                  <img src="assets/espaco-principal.jpeg" alt="Salão principal do Restaurante do Jorge, com mesas de madeira e tampo branco, o balcão de acompanhamentos à esquerda e clientes almoçando" width="1000" height="1333" loading="lazy" />
+                  <span class="facade-card__tag">01 · Espaço principal</span>
+                </div>
+              </figure>
+              <div class="space__copy">
+                <p class="eyebrow eyebrow--dark"><span></span> Espaço principal</p>
+                <h3>O coração da casa</h3>
+                <p>Este é o salão principal do Restaurante do Jorge: amplo, com mesas de madeira e tampo branco, o balcão de acompanhamentos à vista e aquele movimento bom de quem vem almoçar bem.</p>
+              </div>
+            </article>
+
+            <article class="space space--reverse">
+              <figure class="space__media">
+                <div class="space__image">
+                  <img src="assets/espaco-reservas.jpeg" alt="Espaço para reservas do Restaurante do Jorge, com mesas compridas de madeira e tampo branco, cadeiras estofadas e um cadeirão infantil" width="1000" height="1333" loading="lazy" />
+                  <span class="facade-card__tag facade-card__tag--gold">02 · Espaço para reservas</span>
+                </div>
+              </figure>
+              <div class="space__copy">
+                <p class="eyebrow eyebrow--dark"><span></span> Espaço para reservas</p>
+                <h3>Mesa garantida para o seu grupo</h3>
+                <p>Um salão à parte para quem quer chegar e já ter lugar: mesas compridas, com bastante espaço para reunir a família, os amigos ou a turma do trabalho. Também há cadeirão para os pequenos.</p>
+                <div class="space__actions">
+                  <a class="button button--gold" href="https://wa.me/5579999440931?text=Ol%C3%A1%21%20Gostaria%20de%20fazer%20uma%20reserva%20no%20Restaurante%20do%20Jorge.%0A%0ADia%3A%0AHor%C3%A1rio%3A%0AN%C3%BAmero%20de%20pessoas%3A" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                    Faça sua reserva
+                  </a>
+                </div>
+                <p class="space__note">Você será levado ao WhatsApp com uma mensagem pronta. É só preencher o dia, o horário e o número de pessoas.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="contact-section section-light" id="contato" aria-labelledby="contact-title">
         <div class="container contact-grid">
           <div class="contact-copy">
@@ -237,7 +426,7 @@
             <h2 id="contact-title">A gente se encontra <em>em Glória.</em></h2>
             <p>Chame a equipe, acompanhe o restaurante e encontre o caminho até a nossa porta.</p>
             <div class="contact-actions">
-              <a class="contact-link contact-link--whatsapp" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Restaurante%20do%20Jorge." target="_blank" rel="noreferrer">
+              <a class="contact-link contact-link--whatsapp" href="https://wa.me/5579999440931?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Restaurante%20do%20Jorge." target="_blank" rel="noopener noreferrer">
                 <span class="contact-link__icon contact-link__icon--whatsapp" aria-hidden="true"><i class="bi bi-whatsapp brand-icon brand-icon--whatsapp"></i></span>
                 <span><small>WhatsApp · ligação direta</small><strong>(79) 99944-0931</strong></span>
                 <span class="contact-link__arrow" aria-hidden="true">↗</span>
@@ -247,7 +436,7 @@
                 <span><small>Ligação direta</small><strong>(79) 99944-0931</strong></span>
                 <span class="contact-link__arrow" aria-hidden="true">↗</span>
               </a>
-              <a class="contact-link" href="https://www.instagram.com/restaurantedojorge/" target="_blank" rel="noreferrer">
+              <a class="contact-link" href="https://www.instagram.com/restaurantedojorge/" target="_blank" rel="noopener noreferrer">
                 <span class="contact-link__icon contact-link__icon--insta" aria-hidden="true"><i class="bi bi-instagram brand-icon brand-icon--instagram"></i></span>
                 <span><small>Instagram</small><strong>@restaurantedojorge</strong></span>
                 <span class="contact-link__arrow" aria-hidden="true">↗</span>
@@ -259,7 +448,7 @@
             <div class="address-card__rule"></div>
             <p class="address-card__name">Restaurante<br />do Jorge</p>
             <address>Praça José Valderedo Silva, 277<br />Bairro Brasília<br />Nossa Senhora da Glória · SE<br />CEP 49680-000</address>
-            <a class="button button--outline address-card__button" href="https://www.google.com/maps/place/Restaurante+do+Jorge/@-10.2104833,-37.417526,17z/data=!3m1!4b1!4m6!3m5!1s0x70f78ee0f34afbb:0x3bf5bd82b8af27f3!8m2!3d-10.2104833!4d-37.4149511!16s%2Fg%2F1ptzqvz5t?entry=ttu&amp;g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noreferrer">
+            <a class="button button--outline address-card__button" href="https://www.google.com/maps/place/Restaurante+do+Jorge/@-10.2104833,-37.417526,17z/data=!3m1!4b1!4m6!3m5!1s0x70f78ee0f34afbb:0x3bf5bd82b8af27f3!8m2!3d-10.2104833!4d-37.4149511!16s%2Fg%2F1ptzqvz5t?entry=ttu&amp;g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
               Abrir no Google Maps <span aria-hidden="true">↗</span>
             </a>
             <span class="address-card__watermark" aria-hidden="true">J</span>
@@ -274,7 +463,7 @@
           <span class="brand__mark"><img src="assets/logo.jpg" alt="" width="52" height="52" loading="lazy" /></span>
           <span class="brand__text"><strong>Restaurante do Jorge</strong><span>A melhor picanha da cidade</span></span>
         </a>
-        <p>Feito com orgulho em Nossa Senhora da Glória, SE <span aria-hidden="true">✦</span> 2026</p>
+        <p>Feito com orgulho em Nossa Senhora da Glória, SE <span aria-hidden="true">✦</span> 2026 <span aria-hidden="true">✦</span> Site por <a class="footer__credit" href="https://www.instagram.com/pejota_dev/" target="_blank" rel="noopener noreferrer">Pejota DEV</a></p>
         <a class="footer__top" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
       </div>
     </footer>
